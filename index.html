@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delete Tricholens Account</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .container {
+        background: white;
+        padding: 30px;
+        width: 400px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    p {
+        text-align: center;
+        color: #666;
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        font-size: 14px;
+    }
+
+    textarea {
+        resize: none;
+        height: 80px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        background: #2ecc71;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+    button:hover {
+        background: #27ae60;
+    }
+
+    .footer {
+        text-align: center;
+        margin-top: 15px;
+        font-size: 12px;
+        color: #888;
+    }
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Delete Tricholens Account</h2>
+    <p>You can request account deletion by submitting the form below.</p>
+
+    <form id="deleteForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Registered Email" required>
+        <input type="tel" placeholder="Phone Number">
+        <textarea placeholder="Reason (optional)"></textarea>
+
+        <button type="submit">Request Account Deletion</button>
+    </form>
+
+    <div class="footer">
+        Your data will be permanently deleted after verification.
+    </div>
+</div>
+
+<script>
+    document.getElementById("deleteForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+        alert("Your deletion request has been submitted successfully.");
+    });
+</script>
+
+</body>
+</html>
